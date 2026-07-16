@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nour Soliman — Performance Marketing</title>
+<meta name="description" content="Performance marketer for e-commerce and B2B brands across Egypt and MENA. 7X average ROAS. 10M+ EGP in tracked revenue.">
+<meta property="og:title" content="Nour Soliman — Performance Marketing">
+<meta property="og:description" content="7X average ROAS. 10M+ EGP tracked revenue. Media buying, content, and CRO for MENA brands.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0A0A0A;
+  --panel:#000000;
+  --line:#201E19;
+  --yellow:#FFC72C;
+  --yellow-dim:#C99A1F;
+  --text:#F5F2EA;
+  --muted:#847E73;
+  --display:"Instrument Serif",Georgia,serif;
+  --body:"Space Grotesk",system-ui,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg);color:var(--text);
+  font-family:var(--body);font-size:16px;line-height:1.6;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+.wrap{max-width:1060px;margin:0 auto;padding:0 24px}
+section{padding:92px 0}
+::selection{background:var(--yellow);color:#000}
+
+.hazard{
+  height:12px;
+  background:repeating-linear-gradient(-45deg,var(--yellow) 0 16px,#0A0A0A 16px 32px);
+}
+
+.eyebrow{
+  font-size:11px;font-weight:600;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--yellow);margin-bottom:20px;
+}
+
+/* ---- hero ---- */
+.hero{padding:80px 0 60px}
+.hero h1{
+  font-family:var(--display);font-weight:400;
+  font-size:clamp(3rem,10vw,6.2rem);
+  line-height:.98;letter-spacing:-.015em;
+}
+.hero h1 em{font-style:italic;color:var(--yellow)}
+.hero .pos{
+  margin-top:24px;font-size:clamp(1rem,2.4vw,1.2rem);
+  color:var(--muted);max-width:38ch;
+}
+.stats{
+  display:grid;grid-template-columns:1fr 1fr;gap:1px;
+  background:var(--line);border:1px solid var(--line);
+  margin:48px 0 34px;
+}
+.stat{background:var(--panel);padding:30px 24px}
+.stat b{
+  display:block;font-family:var(--display);font-weight:400;
+  font-size:clamp(2.4rem,7vw,3.8rem);line-height:1;color:var(--yellow);
+}
+.stat span{
+  display:block;margin-top:10px;font-size:10.5px;font-weight:600;
+  letter-spacing:.16em;text-transform:uppercase;color:var(--muted);
+}
+
+/* ---- buttons ---- */
+.btn{
+  display:inline-block;background:var(--yellow);color:#000;
+  font-family:var(--body);font-weight:700;font-size:15px;
+  padding:17px 32px;border:none;border-radius:2px;cursor:pointer;
+  text-decoration:none;transition:transform .15s ease,background .15s ease;
+}
+.btn:hover{background:#fff;transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.btn-ghost{background:transparent;color:var(--yellow);border:1px solid var(--yellow-dim)}
+.btn-ghost:hover{background:var(--yellow);color:#000}
+
+h2{
+  font-family:var(--display);font-weight:400;
+  font-size:clamp(2rem,5.5vw,3.1rem);line-height:1.04;letter-spacing:-.01em;
+}
+h2 em{font-style:italic;color:var(--yellow)}
+.lede{color:var(--muted);margin-top:16px;max-width:54ch}
+
+/* ---- proof: stacked, bare ---- */
+.stack{margin-top:44px;display:grid;gap:28px}
+.stack figure{margin:0}
+.stack figcaption{
+  display:flex;justify-content:space-between;align-items:baseline;
+  flex-wrap:wrap;gap:4px 16px;margin-bottom:8px;
+}
+.stack .tag{
+  font-size:10.5px;font-weight:700;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--yellow);
+}
+.stack .val{font-size:12.5px;color:var(--muted);letter-spacing:.02em}
+.stack img{
+  display:block;width:100%;height:auto;
+  border:1px solid var(--line);border-radius:3px;
+  background:#fff;
+}
+.disclaimer{
+  margin-top:22px;font-size:12px;color:var(--muted);letter-spacing:.04em;
+}
+
+/* ---- services ---- */
+.svc{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));
+  gap:1px;background:var(--line);border:1px solid var(--line);margin-top:44px;
+}
+.card{background:var(--panel);padding:32px 28px}
+.card .n{
+  font-size:11px;font-weight:600;color:var(--yellow-dim);letter-spacing:.16em;
+}
+.card h3{
+  font-family:var(--display);font-weight:400;font-size:1.5rem;
+  margin:12px 0 10px;letter-spacing:.005em;
+}
+.card p{color:var(--muted);font-size:14.5px;line-height:1.65}
+
+/* ---- form ---- */
+.formsec{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.formsec .wrap{max-width:660px;text-align:center}
+form{margin-top:36px;max-width:620px;margin-left:auto;margin-right:auto;text-align:left}
+.field{margin-bottom:22px}
+label{
+  display:block;font-size:11px;font-weight:600;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--muted);margin-bottom:9px;
+}
+input,select,textarea{
+  width:100%;background:#0F0F0F;border:1px solid var(--line);
+  color:var(--text);font-family:var(--body);font-size:16px;
+  padding:15px 16px;border-radius:2px;
+}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--yellow)}
+textarea{resize:vertical;min-height:110px}
+.err{display:none;color:var(--yellow);font-size:12.5px;margin-top:7px}
+.field.invalid .err{display:block}
+.field.invalid input,.field.invalid select,.field.invalid textarea{border-color:var(--yellow)}
+.note{margin-top:16px;font-size:12px;color:var(--muted);letter-spacing:.03em}
+.fallback{display:none}
+.fallback.show{display:block}
+.fallback a{color:var(--yellow)}
+
+/* ---- cta band ---- */
+.band{text-align:center;padding:80px 0}
+.band h2{margin-bottom:26px}
+
+/* ---- footer ---- */
+footer{
+  border-top:1px solid var(--line);padding:44px 0;
+  display:flex;justify-content:space-between;align-items:center;
+  flex-wrap:wrap;gap:18px;
+}
+footer .nm{font-family:var(--display);font-size:1.15rem}
+footer a{color:var(--muted);text-decoration:none;font-size:14px;margin-left:22px}
+footer a:hover{color:var(--yellow)}
+footer .links{display:flex;flex-wrap:wrap}
+footer .links a:first-child{margin-left:0}
+
+@media (max-width:560px){
+  section{padding:64px 0}
+  .stats{grid-template-columns:1fr}
+  footer{flex-direction:column;align-items:flex-start}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Nour Soliman — Performance Marketing</p>
+    <h1>I make ad budgets <em>pay back.</em></h1>
+    <p class="pos">Media buying, content, and CRO for e-commerce and B2B brands across Egypt and MENA.</p>
+
+    <div class="stats">
+      <div class="stat"><b>7X</b><span>Average ROAS</span></div>
+      <div class="stat"><b>10M+</b><span>EGP revenue tracked</span></div>
+    </div>
+
+    <a class="btn" href="#start">Book a discovery call</a>
+  </header>
+</div>
+
+<div class="hazard"></div>
+
+<!-- PROOF -->
+<section>
+  <div class="wrap">
+    <p class="eyebrow">Receipts</p>
+    <h2>The numbers, <em>from the accounts.</em></h2>
+    <p class="lede">Pulled straight from Meta Ads Manager and Shopify. Client names removed — the results aren't.</p>
+
+    <div class="stack">
+      <figure>
+        <figcaption><span class="tag">Shopify — E-commerce</span><span class="val">EGP 1.38M sales · 210 orders · June 2026</span></figcaption>
+        <img src="images/proof-01.png" alt="Shopify dashboard — EGP 1.38M total sales in June 2026, 210 orders" loading="eager">
+      </figure>
+      <figure>
+        <figcaption><span class="tag">Meta Ads — EGP account</span><span class="val">8.28 avg ROAS · 55 purchases · 4 ad sets</span></figcaption>
+        <img src="images/proof-02.png" alt="Meta Ads Manager — 8.28 average ROAS across 4 ad sets" loading="lazy">
+      </figure>
+      <figure>
+        <figcaption><span class="tag">Meta Ads — EGP account</span><span class="val">9.09 ROAS · EGP 45.5K value on 5K spend</span></figcaption>
+        <img src="images/proof-03.jpg" alt="Meta Ads Manager — 9.09 ROAS campaign" loading="lazy">
+      </figure>
+      <figure>
+        <figcaption><span class="tag">Meta Ads — EGP account</span><span class="val">7.23 avg ROAS · 33 purchases</span></figcaption>
+        <img src="images/proof-04.png" alt="Meta Ads Manager — 7.23 average ROAS" loading="lazy">
+      </figure>
+      <figure>
+        <figcaption><span class="tag">Meta Ads — EGP account</span><span class="val">6.48 avg ROAS · 43 purchases · winner vs test split</span></figcaption>
+        <img src="images/proof-05.png" alt="Meta Ads Manager — 6.48 average ROAS, 43 purchases" loading="lazy">
+      </figure>
+      <figure>
+        <figcaption><span class="tag">Meta Ads — EGP account</span><span class="val">61 purchases · EGP 50.1K value · 7 ad sets</span></figcaption>
+        <img src="images/proof-06.png" alt="Meta Ads Manager — 61 purchases across 7 ad sets" loading="lazy">
+      </figure>
+      <figure>
+        <figcaption><span class="tag">Meta Ads — EGP account</span><span class="val">8.86 ROAS single ad set</span></figcaption>
+        <img src="images/proof-07.png" alt="Meta Ads Manager — 8.86 ROAS ad set" loading="lazy">
+      </figure>
+      <figure>
+        <figcaption><span class="tag">Shopify — E-commerce</span><span class="val">EGP 761K sales · 60.75% returning customers · first half of July</span></figcaption>
+        <img src="images/proof-08.png" alt="Shopify dashboard — EGP 761K sales, 60.75% returning customer rate" loading="lazy">
+      </figure>
+      <figure>
+        <figcaption><span class="tag">Shopify — E-commerce</span><span class="val">EGP 5,540 average order value</span></figcaption>
+        <img src="images/proof-09.png" alt="Shopify — average order value EGP 5,540" loading="lazy">
+      </figure>
+      <figure>
+        <figcaption><span class="tag">Meta Ads — EGP account</span><span class="val">EGP 262K results value · catalogue + sales campaigns</span></figcaption>
+        <img src="images/proof-10.jpg" alt="Meta Ads Manager — EGP 262K results value campaign" loading="lazy">
+      </figure>
+      <figure>
+        <figcaption><span class="tag">Meta Ads — USD account</span><span class="val">225 purchases · flagged "High performing" by Meta</span></figcaption>
+        <img src="images/proof-11.png" alt="Meta Ads Manager USD account — high performing campaign, 225 purchases" loading="lazy">
+      </figure>
+      <figure>
+        <figcaption><span class="tag">Meta Ads — USD account</span><span class="val">$8.6K value on $2.5K spend · still active</span></figcaption>
+        <img src="images/proof-12.png" alt="Meta Ads Manager — active high performing campaign" loading="lazy">
+      </figure>
+      <figure>
+        <figcaption><span class="tag">Meta Ads — USD account</span><span class="val">4.98 ROAS ad set · July</span></figcaption>
+        <img src="images/proof-13.png" alt="Meta Ads Manager — 4.98 ROAS ad set" loading="lazy">
+      </figure>
+    </div>
+    <p class="disclaimer">Client identities anonymized under NDA. Full account walkthroughs available on a call.</p>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section>
+  <div class="wrap">
+    <p class="eyebrow">What I do</p>
+    <h2>Six ways I <em>get involved.</em></h2>
+    <p class="lede">Most brands start with one. The ones that scale end up using three or four.</p>
+
+    <div class="svc">
+      <article class="card">
+        <span class="n">01</span>
+        <h3>Media Buying</h3>
+        <p>Meta and Google Ads campaigns built, launched, and scaled. Structure, targeting, creative testing, and daily optimization against a real ROAS target — not vanity reach.</p>
+      </article>
+      <article class="card">
+        <span class="n">02</span>
+        <h3>Content Strategy</h3>
+        <p>Full content systems across formats: reels, static, UGC, carousels, long-form, and ad creative. Built around what actually sells, mapped to a calendar your team can execute.</p>
+      </article>
+      <article class="card">
+        <span class="n">03</span>
+        <h3>Site &amp; CRO Audit</h3>
+        <p>Where your traffic leaks. Funnel teardown from ad click to checkout, with prioritized fixes ranked by impact — so ad money stops paying for a broken page.</p>
+      </article>
+      <article class="card">
+        <span class="n">04</span>
+        <h3>Pricing Consultation</h3>
+        <p>Bottom-up pricing built from real cost, margin, and market ceiling. Find out which SKUs can carry ad spend and which ones are quietly losing you money.</p>
+      </article>
+      <article class="card">
+        <span class="n">05</span>
+        <h3>Operations Audit</h3>
+        <p>The unglamorous half of growth. Fulfilment, response time, inventory, and team workflow — reviewed for the bottlenecks that cap your revenue before ads ever do.</p>
+      </article>
+      <article class="card">
+        <span class="n">06</span>
+        <h3>AI Shoot</h3>
+        <p>Product and lifestyle imagery generated with AI instead of booking a studio. Campaign-ready creative in days, at a fraction of a shoot budget.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<div class="hazard"></div>
+
+<!-- FORM -->
+<section class="formsec" id="start">
+  <div class="wrap">
+    <p class="eyebrow">Start here</p>
+    <h2>Tell me <em>what's broken.</em></h2>
+    <p class="lede">Three questions. Hit send and it opens WhatsApp with your answers already filled in — I'll reply with whether I can actually help.</p>
+
+    <form id="leadForm" novalidate>
+      <div class="field" id="f-brand">
+        <label for="brand">Brand name</label>
+        <input type="text" id="brand" name="brand" autocomplete="organization" placeholder="Your brand">
+        <span class="err">Add your brand name so I know who I'm talking to.</span>
+      </div>
+
+      <div class="field" id="f-budget">
+        <label for="budget">Monthly ad budget</label>
+        <select id="budget" name="budget">
+          <option value="">Select a range</option>
+          <option>Under 10,000 EGP</option>
+          <option>10,000 – 30,000 EGP</option>
+          <option>30,000 – 75,000 EGP</option>
+          <option>75,000 – 150,000 EGP</option>
+          <option>150,000+ EGP</option>
+          <option>Not running ads yet</option>
+        </select>
+        <span class="err">Pick a range — it tells me what's realistic.</span>
+      </div>
+
+      <div class="field" id="f-problem">
+        <label for="problem">What's the problem right now?</label>
+        <textarea id="problem" name="problem" placeholder="e.g. ROAS dropped from 4X to 1.8X over two months and we can't find why."></textarea>
+        <span class="err">Give me a sentence or two — vague gets a vague answer.</span>
+      </div>
+
+      <button type="submit" class="btn">Send and open WhatsApp</button>
+      <p class="note">Goes straight to my WhatsApp. No mailing list, no funnel.</p>
+      <p class="note fallback" id="fallback">WhatsApp didn't open? <a href="#" id="fallbackLink" target="_blank" rel="noopener">Tap here to open it manually.</a></p>
+    </form>
+  </div>
+</section>
+
+<div class="hazard"></div>
+
+<!-- CTA BAND -->
+<section class="band">
+  <div class="wrap">
+    <h2>Still <em>scrolling?</em></h2>
+    <a class="btn btn-ghost" href="#start">Book a discovery call</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<div class="wrap">
+  <footer>
+    <span class="nm">Nour Soliman</span>
+    <div class="links">
+      <a href="#start">Book a call</a>
+      <a href="https://wa.me/201553529044" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="https://linkedin.com/in/nourmaher" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://instagram.com/iamnoursoliman" target="_blank" rel="noopener">Instagram</a>
+    </div>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var WA = "201553529044";
+  var form = document.getElementById("leadForm");
+
+  function check(id, val){
+    var f = document.getElementById("f-" + id);
+    if(!val || !val.trim()){ f.classList.add("invalid"); return false; }
+    f.classList.remove("invalid"); return true;
+  }
+
+  ["brand","budget","problem"].forEach(function(id){
+    document.getElementById(id).addEventListener("input", function(){
+      document.getElementById("f-"+id).classList.remove("invalid");
+    });
+  });
+
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    var brand   = document.getElementById("brand").value;
+    var budget  = document.getElementById("budget").value;
+    var problem = document.getElementById("problem").value;
+
+    var ok = check("brand",brand) & check("budget",budget) & check("problem",problem);
+    if(!ok){
+      document.querySelector(".field.invalid input, .field.invalid select, .field.invalid textarea").focus();
+      return;
+    }
+
+    var msg = "Hi Nour — coming from your portfolio page.\n\n"
+            + "Brand: " + brand + "\n"
+            + "Monthly ad budget: " + budget + "\n"
+            + "Current problem: " + problem;
+
+    var url = "https://wa.me/" + WA + "?text=" + encodeURIComponent(msg);
+
+    var fb = document.getElementById("fallback");
+    document.getElementById("fallbackLink").href = url;
+    fb.classList.add("show");
+
+    window.location.href = url;
+  });
+})();
+</script>
+</body>
+</html>
